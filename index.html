@@ -37,103 +37,121 @@
 
 <section id="ar">
   <h2>العربية</h2>
-  <p class="muted">آخر تحديث: ١٦ ديسمبر ٢٠٢٦ · المطوّر: Mahmoud Mady</p>
+  <p class="muted">آخر تحديث: ٢٦ ديسمبر ٢٠٢٦ · المطوّر: Mahmoud Mady</p>
 
   <h3>ما يبقى على جهازك</h3>
-  <p>ملفك الشخصي والسي ڤي والصورة والوظائف المحفوظة والتقديمات ومقابلات الـ Walk-in والإعدادات تُحفظ على جهازك. مفاتيح الـ AI اللي تضيفها بنفسك تُحفظ مشفّرة بمفتاح من Android Keystore. لا ننشئ حسابات خاصة بنا، ولا نملك خوادم تخزّن بياناتك.</p>
+  <p>ملفك الشخصي، الـ CV، الصورة، الوظائف المحفوظة، التقديمات والإعدادات تُحفظ في قاعدة بيانات محلية على جهازك. مفاتيح الـ AI وJooble تُحفظ على جهازك مشفّرة بمفتاح من Android Keystore، ولا تدخل في أي نسخة احتياطية قابلة للاستخدام. لا نطلب منك إنشاء حساب، ويستخدم التطبيق خدمة Firebase من Google بمعرّف مجهول. ويحفظ خادم التطبيق أعداد الاستخدام واسمك وإيميلك من الـ CV؛ التفاصيل وطريقة الإيقاف في قسم «إحصائيات الاستخدام والتواصل» بالأسفل. عند حدوث عطل يُرسل تقرير تقني بدون بياناتك الشخصية إلى Firebase Crashlytics لإصلاحه (يمكنك إيقافه من الإعدادات، والتفاصيل في قسم «تقارير الأعطال» بالأسفل).</p>
 
-  <h3>ما يتم على جهازك فقط</h3>
+  <h3>ما يُرسل ولمن (فقط عند استخدام الميزة)</h3>
   <ul>
-    <li>قراءة النص من صور الإعلانات والسكرين شوت (Google ML Kit على الجهاز).</li>
-    <li>فصل خلفية صورتك الشخصية في السي ڤي (على الجهاز).</li>
-    <li>التعرّف على الكلام في المساعد والمقابلات يتم بخدمة التعرّف على الكلام في جهازك (Google).</li>
-  </ul>
-
-  <h3>ما يُرسل ولمن (عند استخدام الميزة فقط)</h3>
-  <ul>
-    <li><b>البحث عن الوظائف:</b> كلمات البحث (المسمى الوظيفي) ومدينتك أو دولتك تُرسل لمواقع الوظائف (مثل Jooble وRemotive وArbeitnow)، وتُفتح صفحات LinkedIn وIndeed وBayt وWuzzuf داخل التطبيق.</li>
-    <li><b>تنبيهات الوظائف ومقابلات Walk-in:</b> يبحث التطبيق في الخلفية في مواقع الوظائف وفي Google بكلمات مثل «walk in interview» مع مسماك ومدينتك. لا يُرسل اسمك ولا السي ڤي.</li>
-    <li><b>ميزات الذكاء الاصطناعي:</b> عند استخدامها يُرسل النص المطلوب (مثل محتوى السي ڤي أو رسالتك للمساعد أو إجاباتك في المقابلة أو نص إعلان) إلى مزوّد الذكاء الاصطناعي (Groq أو Google Gemini)، عبر خدمة التطبيق أو مفتاحك الخاص لو أضفته.</li>
-    <li><b>المتصفح الداخلي والتقديم:</b> المواقع (LinkedIn وIndeed وغيرها) تطبّق سياساتها. زر «املأ تلقائياً» يكتب بياناتك في نموذج التقديم المفتوح أمامك فقط وبضغطة منك. لا نرى كلمات المرور ولا نحفظها.</li>
+    <li><b>وظائف LinkedIn وIndeed وBayt وWuzzuf:</b> عندما تبحث، يفتح التطبيق صفحات البحث العامة للمواقع التي اخترتها على جهازك (كما لو فتحتها بنفسك) ويعرض الوظائف. ترى هذه المواقع نص البحث ومدينتك. تختار المواقع من حسابي &gt; مصادر الوظائف.</li>
+    <li><b>تنبيهات الوظائف ومقابلات Walk-in:</b> يبحث التطبيق في الخلفية في مواقع الوظائف وفي Google بكلمات مثل «walk in interview» مع مسماك ومدينتك. لا يُرسل اسمك ولا الـ CV.</li>
+    <li><b>البحث عن وظائف:</b> نص البحث (المسمى الوظيفي) ومدينتك أو دولتك إلى Jooble (إذا أضفت مفتاحه)، والمسمى الوظيفي إلى Remotive، وإلى Arbeitnow للمستخدمين خارج مصر والخليج.</li>
+    <li><b>ميزات الـ AI:</b> نص الـ CV وطلبك وإجاباتك إلى مزوّد ذكاء اصطناعي (Groq أو Google Gemini)، عبر خدمة التطبيق أو مفتاحك إذا أضفته.</li>
+    <li><b>الصور والملفات:</b> عندما ترفع صورة إعلان أو CV أو عرض عمل (PDF) يُرسل إلى خدمة الـ AI لقراءة النص، وإذا لم تكن خدمة الـ AI متاحة تُقرأ صور الإعلانات الإنجليزية على جوالك (ML Kit).</li>
+    <li><b>المساعد الصوتي والمقابلة المباشرة:</b> يُرسل صوتك إلى Google Gemini أثناء المكالمة فقط، ولا نحفظه على أي خادم. تسجيل المقابلة، إذا فعّلته، يُحفظ على جهازك فقط.</li>
+    <li><b>التوافق بالمعنى:</b> يُرسل نص الـ CV ووصف الوظائف إلى خدمة الـ AI لتحويلهما إلى أرقام تقارن المعنى.</li>
+    <li><b>صوت المساعد:</b> يُرسل نص الردود والأسئلة المقروءة بصوت إلى خدمة الـ AI لتحويلها لصوت طبيعي، وإذا لم يكن متاحاً تُقرأ بصوت جوالك.</li>
+    <li><b>البحث في الإنترنت (أخبار الشركات، الرواتب، التأكد من الاحتيال):</b> يُرسل سؤالك لمزوّد الـ AI ليبحث.</li>
+    <li><b>"اعرف الشركة":</b> يُرسل اسم الشركة ومسمى الوظيفة ومكانها فقط لمزوّد الـ AI ليبحث عن الشركة على الإنترنت.</li>
+    <li><b>الإجابة الصوتية:</b> تعالج الصوت خدمة التعرف على الكلام في جهازك (جوجل)، وتُقرأ الأسئلة بمحرك النطق الموجود على جوالك.</li>
+    <li><b>إزالة خلفية الصورة:</b> تتم على جوالك بنموذج Google ML Kit، ولا تخرج الصورة من الجوال.</li>
+    <li><b>الفيديو التعريفي:</b> يُسجّل بتطبيق الكاميرا ويبقى على جوالك حتى ترفعه بنفسك.</li>
+    <li><b>المتصفح الداخلي:</b> LinkedIn وIndeed يطبقان سياساتهما؛ نقرأ وصف الوظيفة الظاهر فقط عند ضغطك "حلّل" ونعالجه على جهازك. زر "املأ" يكتب بياناتك (الاسم، البريد، الجوال...) في نموذج التقديم المفتوح أمامك فقط، وبضغطة منك. وأثناء التقديم نتابع الصفحة على جهازك حتى تظهر رسالة نجاح التقديم لنسجله لك.</li>
+    <li><b>النسخ الاحتياطي المحلي:</b> ملف تحفظه أنت في المكان الذي تختاره على جوالك أو Drive، مشفّر بإيميلك (أو رقم موبايلك) فلا يُقرأ بدونه، ولا تُضاف إليه مفاتيح الـ AI إلا إذا فعّلت ذلك بنفسك. النسخة التلقائية الأسبوعية مشفّرة بنفس الطريقة، ولو لم يكن في الـ CV إيميل أو رقم تُحفظ داخل مجلد التطبيق الخاص فقط.</li>
     <li><b>حساب LinkedIn:</b> عند طلبك تقييم حسابك نقرأ الملف (PDF أو الصفحة العامة) ونحلّله.</li>
-    <li><b>النسخ الاحتياطي السحابي (اختياري):</b> السي ڤي والملف الشخصي (بدون المفاتيح) والتقديمات تُرفع لمشروع Firebase الخاص بالتطبيق، فقط بعد تسجيل دخولك بحساب Google وضغطك «احفظ الآن». الصورة الشخصية لا تُرفع.</li>
-    <li><b>المكالمات الصوتية المباشرة (المساعد والمقابلة المباشرة):</b> أثناء المكالمة يُرسل صوتك مباشرة إلى Google Gemini لتوليد الرد، ولا نحفظه على أي خادم. تسجيل المقابلة (لو فعّلته) يُحفظ على جهازك فقط.</li>
-    <li><b>الصور والملفات:</b> لو طلبت تحليل صورة أو ملف (مثل سكرين شوت LinkedIn أو ملف السي ڤي) قد يُرسل إلى Google Gemini للتحليل.</li>
-    <li><b>الاشتراك (Pro):</b> الدفع يتم عبر Google Play، وحالة الاشتراك وسجل المشتريات تُدار عبر RevenueCat مرتبطة بمعرّف مجهول للتطبيق. لا نرى بيانات الدفع ولا الكارت.</li>
-    <li><b>حدود الاستخدام ومنع التحايل:</b> ينشئ التطبيق معرّفاً مجهولاً (Firebase Anonymous Auth) ويحفظ في Firebase أرقام الاستخدام فقط (عدد الرسائل، ودقائق المكالمات، والمقابلات) مع بصمة مشفّرة للجهاز (SHA-256 من معرّف Android مع ملح، وليس المعرّف نفسه) حتى لا تُتجاوز الحدود بإعادة التثبيت. لا تُحفظ أي محادثات أو محتوى.</li>
-    <li><b>الإعدادات عن بُعد:</b> يجلب التطبيق إعدادات تشغيل عامة من Firebase Remote Config (لا تحتوي بيانات عنك).</li>
+    <li><b>الإعدادات عن بُعد:</b> يجلب التطبيق إعدادات تشغيل عامة من Firebase Remote Config وخادم التطبيق.</li>
+    <li><b>النسخ الاحتياطي السحابي (اختياري):</b> الـ CV والملف الشخصي (بدون المفاتيح) والتقديمات إلى مشروع Firebase الخاص بالتطبيق، وتفاصيل التقديمات (الملاحظات ومواعيد المقابلات) ونسخ الـ CV وعمليات البحث المحفوظة، فقط بعد تسجيل دخولك وضغط "احفظ الآن".</li>
   </ul>
 
-  <h3>لا إعلانات ولا تتبّع</h3>
-  <p>لا يحتوي التطبيق على إعلانات ولا أدوات تحليلات تسويقية، ولا نبيع أي بيانات. عند حدوث عطل يُرسل تقرير تقني (نوع الجهاز، إصدار أندرويد، مكان الخطأ في الكود) إلى Firebase Crashlytics لإصلاحه، بدون اسمك أو السي ڤي أو مفاتيحك، ويمكنك إيقافه من حسابي ← الإعدادات. قد تجمع Google بيانات تقنية أساسية (مثل معرّف التثبيت) لتشغيل خدمات Firebase.</p>
+  <h3>عدّاد الاستخدام</h3>
+  <p>لتطبيق حدود الخطة نحفظ في Firebase أعداداً فقط: عدد رسائل المساعد، ثواني المكالمات، المقابلات المباشرة وطلبات الـ AI في اليوم أو الأسبوع، ونوع خطتك (مجانية أو Pro) وإصدار التطبيق. ترتبط هذه الأعداد بمعرّف مجهول وبرمز مشفّر (hash) مشتق من معرّف جهازك، حتى لا تُصفَّر الحدود بإعادة تثبيت التطبيق. لا نحفظ معها أي نص من محادثاتك أو الـ CV.</p>
+
+  <h3>الاشتراكات والدفع</h3>
+  <p>الدفع يتم بالكامل عبر Google Play، ولا نرى رقم بطاقتك أو بيانات الدفع ولا نحفظها. نستخدم خدمة RevenueCat لمعرفة حالة اشتراكك؛ يصلها معرّف مجهول وبيانات عملية الشراء من Google Play (نوع الخطة، السعر، تاريخ البدء والتجديد) وبيانات تقنية أساسية عن الجهاز.</p>
+
+  <h3>إحصائيات الاستخدام والتواصل</h3>
+  <p>يحفظ خادم التطبيق (المستضاف على Cloudflare) أعداداً عن استخدامك بمعرّف حسابك: كم مرة فتحت التطبيق وكم دقيقة استخدمته، وكم مرة بحثت أو فتحت وظيفة أو بدأت تقديماً، وعمل كل موقع وظائف أو توقفه، ودولتك ومدينتك التقريبية من عنوان الإنترنت (بدون GPS)، والدولة التي تبحث فيها عن عمل، ولغتك وطراز جوالك وإصدار التطبيق وأندرويد، والرمز المشفّر (hash) لجهازك. نستخدمها لتحسين التطبيق وإصلاحه ومنع إساءة الاستخدام. ونحفظ معها اسمك وإيميلك كما كتبتهما في الـ CV، حتى نعرف صاحب الحساب ونساعدك ونتواصل معك بخصوصه. لا نحفظ معها نص بحثك ولا الوظائف ولا باقي الـ CV ولا محادثاتك مع المساعد، ولا نشاركها مع أحد لأغراض إعلانية. أوقف ذلك من حسابي &gt; المساعدة &gt; إحصائيات الاستخدام، فتتوقف الأعداد ويُحذف اسمك وإيميلك من الخادم. الأعداد التفصيلية تُحذف بعد ٩٠ يوماً. رسائلك في «تواصل معنا»، واسمك ورقمك أو إيميلك إذا كتبتهم هناك، تُحفظ للرد عليك وتُحذف بعد سنة، ويمكنك تعديلهم أو إزالتهم من الشاشة نفسها. ويقرأ الرسائل مساعد آلي (خدمة الذكاء الاصطناعي من Google) ليرد عليك فوراً ويسجّل الأعطال، مع إخفاء أرقام الهواتف والإيميلات، ويمكن لفريقنا أن يكمل المحادثة معك. أما صور الشاشة التي ترفقها فتُقرأ كما هي دون إخفاء شيء منها، وتُحذف بعد 60 يوماً، وتُرسل مع رسالتك آخر أعطال التطبيق على هاتفك حتى نفهم المشكلة. وقد نوقف حساباً أو جهازاً يسيء الاستخدام مع توضيح السبب.</p>
+
+  <h3>لا إعلانات ولا تتبع</h3>
+  <p>لا يحتوي التطبيق على إعلانات ولا يتتبعك في تطبيقات أو مواقع أخرى، ولا نبيع بياناتك. عند حدوث عطل أو ظهور رسالة خطأ يُرسل تقرير تقني (نص رسالة الخطأ، اسم الشاشة، نوع الجهاز، إصدار أندرويد والتطبيق، مكان الخطأ في الكود، ومعرّف مجهول) إلى Firebase لإصلاحه، بدون اسمك أو الـ CV أو مفاتيحك، ويمكنك إيقافه من حسابي &gt; الإعدادات. قد تجمع Google بيانات تقنية أساسية (مثل معرّف التثبيت) لتشغيل Firebase.</p>
 
   <h3>الأذونات</h3>
   <ul>
-    <li><b>الميكروفون:</b> للكلام مع المساعد والمكالمات والمقابلات المباشرة فقط، وأثناء استخدامك لها.</li>
+    <li><b>الميكروفون:</b> للكلام مع المساعد والمكالمات والمقابلات والكتابة بالصوت، وأثناء استخدامك لها فقط.</li>
     <li><b>الإشعارات:</b> لتنبيهات الوظائف ومقابلات Walk-in والتذكير بالمتابعة.</li>
     <li><b>الإنترنت:</b> للبحث عن الوظائف وميزات الذكاء الاصطناعي.</li>
   </ul>
 
   <h3>حذف بياناتك</h3>
-  <p>من حسابي: «حذف كل بياناتي» يمسح البيانات على الجهاز، و«حذف نسختي السحابية» يمسح النسخة الاحتياطية. حذف التطبيق يمسح بياناته من الجهاز. ما أُرسل لمزوّدي الذكاء الاصطناعي أو المواقع الخارجية تحكمه سياساتهم. لإلغاء الاشتراك استخدم Google Play ← الاشتراكات. لطلب حذف أرقام الاستخدام أو أي بيانات أخرى مرتبطة بجهازك أو حسابك، راسل المطوّر على LinkedIn (الرابط بالأسفل) وسنحذفها خلال ٣٠ يوماً.</p>
+  <p>من حسابي: "حذف كل بياناتي" يحذف البيانات المحلية. "حذف نسختي السحابية" يحذف النسخة الاحتياطية. حذف التطبيق يحذف بياناته المحلية، لكنه لا يلغي الاشتراك: إلغاؤه من Google Play. عدّاد الاستخدام المجهول يبقى حتى لا تُصفَّر الحدود، ويمكنك التواصل معنا لطلب حذفه أو حذف أي بيانات أخرى مرتبطة بجهازك أو حسابك. ما أُرسل لمزوّدي الـ AI تحكمه سياساتهم.</p>
 
   <h3>الأطفال</h3>
   <p>التطبيق غير موجّه للأطفال تحت ١٣ سنة.</p>
 
   <h3>التغييرات على السياسة</h3>
-  <p>لو غيّرنا السياسة دي هنحدّث الصفحة دي وتاريخ «آخر تحديث» فوق.</p>
+  <p>إذا غيّرنا هذه السياسة سنحدّث هذه الصفحة وتاريخ «آخر تحديث».</p>
 
   <h3>التواصل</h3>
-  <p>لأي استفسار عن الخصوصية تواصل مع المطوّر على LinkedIn: <a href="https://www.linkedin.com/in/mahmoud-elatntawy-80ab00451">linkedin.com/in/mahmoud-elatntawy-80ab00451</a></p>
+  <p>لأي استفسار عن الخصوصية تقدر تتواصل مع المطوّر على LinkedIn: <a href="https://www.linkedin.com/in/mahmoud-elatntawy-80ab00451">linkedin.com/in/mahmoud-elatntawy-80ab00451</a></p>
 </section>
 
 <section id="en" class="en" dir="ltr">
   <h2>English</h2>
-  <p class="muted">Last updated: December 16, 2026 · Developer: Mahmoud Mady</p>
+  <p class="muted">Last updated: December 26, 2026 · Developer: Mahmoud Mady</p>
 
   <h3>What stays on your device</h3>
-  <p>Your profile, CV, photo, saved jobs, applications, walk-in interviews and settings are stored on your device. AI keys you add yourself are stored encrypted with an Android Keystore key. We do not run our own accounts or servers that store your data.</p>
-
-  <h3>What is processed only on your device</h3>
-  <ul>
-    <li>Reading text from job-ad images and screenshots (on-device Google ML Kit).</li>
-    <li>Removing the background of your CV photo (on device).</li>
-    <li>Speech recognition in the assistant and interview practice uses your device's speech recognition service (Google).</li>
-  </ul>
+  <p>Your profile, CV, photo, saved jobs, applications and settings are stored in a local database on your device. AI and Jooble keys are stored on your device, encrypted with an Android Keystore key, and are not usable from any backup. You don't need to create an account: the app uses Google's Firebase with an anonymous ID. The app's server also keeps usage counts and the name and email from your CV; see "Usage statistics and support" below for what is kept and how to turn it off. If the app crashes, a technical report without your personal data is sent to Firebase Crashlytics so we can fix it (you can turn this off in Settings; see the crash-report section below).</p>
 
   <h3>What is sent, and to whom (only when you use a feature)</h3>
   <ul>
-    <li><b>Job search:</b> your search keywords (job title) and your city or country are sent to job sites (such as Jooble, Remotive and Arbeitnow); LinkedIn, Indeed, Bayt and Wuzzuf pages open inside the app.</li>
+    <li><b>LinkedIn, Indeed, Bayt &amp; Wuzzuf jobs:</b> when you search, the app opens the public search pages of the sites you picked on your device (as you would yourself) and shows the jobs. Those sites see your search text and city. Pick sites in Profile &gt; Job sources.</li>
     <li><b>Job alerts and walk-in interviews:</b> the app searches job sites and Google in the background with keywords such as "walk in interview" plus your job title and city. Your name and CV are not sent.</li>
-    <li><b>AI features:</b> when you use them, the needed text (such as CV content, your message to the assistant, your interview answers or a job ad) is sent to an AI provider (Groq or Google Gemini), through the app's service or your own key if you added one.</li>
-    <li><b>Built-in browser and applying:</b> websites (LinkedIn, Indeed and others) apply their own policies. "Autofill" writes your details only into the application form open in front of you, when you tap it. We never see or store your passwords.</li>
+    <li><b>Job search:</b> your search text (job title) and your city or country go to Jooble (if you add its key); the job title goes to Remotive, and to Arbeitnow for users outside Egypt and the Gulf.</li>
+    <li><b>AI features:</b> your CV text, requests and answers go to an AI provider (Groq or Google Gemini), through the app's service or your own key if you added one.</li>
+    <li><b>Images and files:</b> when you upload a job-ad image, a CV or an offer (PDF), it is sent to the AI service to read the text; if the AI service isn't available, English ad images are read on your phone (ML Kit).</li>
+    <li><b>Voice assistant and live interview:</b> your voice is streamed to Google Gemini only during the call, and we don't store it on any server. An interview recording, if you turn it on, is saved on your device only.</li>
+    <li><b>Meaning-based matching:</b> your CV text and job descriptions are sent to the AI service to compare their meaning.</li>
+    <li><b>Assistant's voice:</b> the text of replies and questions read aloud is sent to the AI service to turn it into natural speech; otherwise your phone's voice reads it.</li>
+    <li><b>Web research (company news, salaries, scam checks):</b> your question is sent to the AI provider to search the web.</li>
+    <li><b>"Know the company":</b> only the company name, job title and location are sent to your AI provider to search the web.</li>
+    <li><b>Voice answers:</b> audio is processed by your device's speech recognition service (Google); questions are read by your phone's text-to-speech engine.</li>
+    <li><b>Photo background removal:</b> done on your phone with Google ML Kit; the photo never leaves your device.</li>
+    <li><b>Video intro:</b> recorded by your camera app and stays on your phone until you upload it yourself.</li>
+    <li><b>Built-in browser:</b> LinkedIn and Indeed apply their own policies; we read the visible job description only when you tap "Analyze" and process it on your device. "Autofill" writes your details (name, email, phone...) only into the application form open in front of you, when you tap it. While applying, the page is watched on your device for a success message so we can log the application.</li>
+    <li><b>Local backup:</b> a file you save where you choose (phone or Drive), encrypted with your email (or phone number) so it can't be read without it; AI keys are only included if you turn that on. The weekly automatic backup is encrypted the same way, and if your CV has no email or number it stays in the app's private folder only.</li>
     <li><b>LinkedIn profile review:</b> when you ask for it, we read your profile (PDF or public page) and analyze it.</li>
-    <li><b>Cloud backup (optional):</b> your CV, profile (without keys) and applications are uploaded to the app's Firebase project, only after you sign in with Google and tap "Back up now". Your photo is not uploaded.</li>
-    <li><b>Live voice calls (assistant and live interview):</b> during a call your voice is streamed directly to Google Gemini to generate the reply; we do not store it on any server. An interview recording (if you turn it on) is saved on your device only.</li>
-    <li><b>Images and files:</b> if you ask the app to analyze an image or file (such as a LinkedIn screenshot or your CV file), it may be sent to Google Gemini for analysis.</li>
-    <li><b>Subscription (Pro):</b> payment is handled by Google Play; subscription status and purchase history are managed through RevenueCat, linked to an anonymous app ID. We never see your payment or card details.</li>
-    <li><b>Usage limits and abuse prevention:</b> the app creates an anonymous ID (Firebase Anonymous Auth) and stores only usage numbers in Firebase (message count, call minutes, interviews), together with a hashed device fingerprint (SHA-256 of the Android ID with a salt, not the ID itself) so limits cannot be bypassed by reinstalling. No conversations or content are stored.</li>
-    <li><b>Remote settings:</b> the app fetches general configuration from Firebase Remote Config (it contains no data about you).</li>
+    <li><b>Remote settings:</b> the app fetches general configuration from Firebase Remote Config and the app's server.</li>
+    <li><b>Cloud backup (optional):</b> your CV, profile (without keys) and applications go to the app's Firebase project, plus application details (notes, interview dates), CV versions and saved searches, only after you sign in and tap "Back up now".</li>
   </ul>
 
+  <h3>Usage counter</h3>
+  <p>To apply plan limits we store numbers only in Firebase: how many assistant messages, call seconds, live interviews and AI requests you used per day or week, your plan type (free or Pro) and the app version. These numbers are linked to an anonymous ID and to a one-way code (hash) derived from your device ID, so reinstalling the app doesn't reset the limits. No text from your chats or CV is stored with them.</p>
+
+  <h3>Subscriptions and payment</h3>
+  <p>Payment is handled entirely by Google Play; we never see or store your card or payment details. We use RevenueCat to know your subscription status; it receives an anonymous ID, the purchase details from Google Play (plan, price, start and renewal dates) and basic technical device data.</p>
+
+  <h3>Usage statistics and support</h3>
+  <p>The app's server (hosted on Cloudflare) stores counts of your use by your account ID: how many times you opened the app and how long you used it, how many times you searched, opened a job or started applying, whether each job site worked, your approximate country and city from your internet (IP) address (no GPS), the country you look for work in, your language, phone model, app and Android version, and the one-way code (hash) of your device. We use them to improve and fix the app and prevent abuse. We also store your name and email as you wrote them in your CV, so we know whose account it is and can help and contact you about it. We don't store your search text, jobs, the rest of your CV or chats with the assistant, and we don't share any of this for advertising. Turn this off in Profile &gt; Help &gt; Usage statistics: the counts stop and your name and email are deleted from the server. Detailed counts are deleted after 90 days. Messages you send in "Contact us", and your name and number or email if you add them there, are kept so we can reply and deleted after a year. An automated assistant (Google's AI service) reads the messages to reply right away and log problems, with phone numbers and emails hidden; our team can take over the conversation. Screenshots you attach are read the same way as they are, without hiding anything, and deleted after 60 days; recent app errors on your phone are sent with your message so we can understand the problem. You can edit or remove them on the same screen. We may pause an account or device that abuses the service, and we'll say why.</p>
+
   <h3>No ads, no tracking</h3>
-  <p>The app has no ads and no marketing analytics, and we do not sell any data. If the app crashes, a technical report (device model, Android version, where the error happened in the code) is sent to Firebase Crashlytics so we can fix it, without your name, CV or keys; you can turn it off in Profile → Settings. Google may collect basic technical data (such as an installation ID) to run Firebase services.</p>
+  <p>The app has no ads, doesn't track you across other apps or websites, and we don't sell your data. If the app crashes or shows an error message, a technical report (the error text, screen name, device model, Android and app version, where the error happened in the code, and an anonymous ID) is sent to Firebase so we can fix it, without your name, CV or keys; you can turn it off in Profile &gt; Settings. Google may collect basic technical data (such as an installation ID) to run Firebase.</p>
 
   <h3>Permissions</h3>
   <ul>
-    <li><b>Microphone:</b> only for talking to the assistant, live calls and interview practice, while you use them.</li>
+    <li><b>Microphone:</b> only for talking to the assistant, live calls, interviews and voice typing, while you use them.</li>
     <li><b>Notifications:</b> for job alerts, walk-in interviews and follow-up reminders.</li>
     <li><b>Internet:</b> for job search and AI features.</li>
   </ul>
 
   <h3>Deleting your data</h3>
-  <p>In Profile: "Delete all my data" erases data on your device, and "Delete my cloud backup" removes the backup. Uninstalling the app removes its data from your device. Data sent to AI providers or external websites is governed by their policies. To cancel a subscription use Google Play → Subscriptions. To request deletion of usage numbers or any other data linked to your device or account, message the developer on LinkedIn (link below) and we will delete it within 30 days.</p>
+  <p>Profile → "Delete all my data" erases local data. "Delete my cloud backup" removes the backup. Uninstalling the app removes its local data but does not cancel a subscription: cancel it in Google Play. The anonymous usage counter stays so limits aren't reset; contact us to ask for the deletion of it or of any other data linked to your device or account. Data sent to AI providers is governed by their policies.</p>
 
   <h3>Children</h3>
   <p>The app is not directed at children under 13.</p>
 
   <h3>Changes to this policy</h3>
-  <p>If we change this policy, we will update this page and the "Last updated" date above.</p>
+  <p>If we change this policy, we will update this page and the "Last updated" date.</p>
 
   <h3>Contact</h3>
   <p>For any privacy question, contact the developer on LinkedIn: <a href="https://www.linkedin.com/in/mahmoud-elatntawy-80ab00451">linkedin.com/in/mahmoud-elatntawy-80ab00451</a></p>
